@@ -65,14 +65,11 @@ export default function Hero() {
                                     <span key={`1-${i}`}>{letter}</span>
                                 ))}
                                 <br />
-                                <span className="bg-gradient-to-r from-blue-400 via-cyan-400 to-blue-600 bg-clip-text text-transparent">
-                  {"HOSSAIN ALBY".split("").map((letter, i) => (
-                      <span key={`2-${i}`}>{letter}</span>
-                  ))}
-                </span>
+                                <span className="bg-gradient-to-r from-blue-400 via-cyan-400 to-blue-600 bg-clip-text text-transparent inline-block">
+      {" HOSSAIN ALBY"}
+    </span>
                             </h1>
                         </div>
-
                         <p className="text-xl text-muted-foreground mb-2 font-semibold text-blue-400">
                             Full-Stack Developer | Spring Boot & Angular Expert
                         </p>
